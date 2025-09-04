@@ -1,0 +1,19 @@
+
+<resources>
+    <string name="app_name">miniChatGPT</string>
+    <string name="action_send">전송</string>
+    <string name="action_settings">설정</string>
+    <string name="hint_type_message">메시지를 입력하세요...</string>
+    <string name="title_api_key">OpenAI API Key 입력</string>
+    <string name="hint_api_key">sk-...</string>
+    <string name="title_vibrate_duration">진동 시간 (ms)</string>
+    <string name="title_vibrate_strength">진동 강도 (1-255)</string>
+    <string name="action_save">저장</string>
+    <string name="firstrun_title">최초 실행: OpenAI API Key를 입력하세요</string>
+    <string name="action_save_continue">저장 후 계속</string>
+    <string name="dialog_title_warning">알림</string>
+    <string name="msg_api_key_required">API Key를 입력해야 합니다.</string>
+    <string name="msg_api_key_missing">API Key가 설정되지 않았습니다. 설정에서 입력해 주세요.</string>
+    <string name="msg_api_key_invalid">유효하지 않은 API Key입니다. 설정에서 확인해 주세요.</string>
+    <string name="msg_offline_needed">오프라인 상태입니다. 메시지를 보내려면 인터넷 연결이 필요합니다.</string>
+</resources>

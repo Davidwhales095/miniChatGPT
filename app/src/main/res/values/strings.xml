@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">miniChatGPT</string>
+    <string name="action_send">Send</string>
+    <string name="action_settings">Settings</string>
+    <string name="hint_type_message">Type a message...</string>
+    <string name="title_api_key">Enter your OpenAI API Key</string>
+    <string name="hint_api_key">sk-...</string>
+    <string name="title_vibrate_duration">Vibration Duration (ms)</string>
+    <string name="title_vibrate_strength">Vibration Strength (1-255)</string>
+    <string name="action_save">Save</string>
+    <string name="firstrun_title">First launch: Enter your OpenAI API Key</string>
+    <string name="action_save_continue">Save &amp; Continue</string>
+    <string name="dialog_title_warning">Warning</string>
+    <string name="msg_api_key_required">You must enter an API Key.</string>
+    <string name="msg_api_key_missing">API Key is not set. Please open Settings and enter your key.</string>
+    <string name="msg_api_key_invalid">The API Key is invalid. Please check it in Settings.</string>
+    <string name="msg_offline_needed">You are offline. An internet connection is required to send messages.</string>
+</resources>
