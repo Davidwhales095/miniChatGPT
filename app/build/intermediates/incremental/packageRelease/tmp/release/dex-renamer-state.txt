@@ -1,4 +1,0 @@
-#Thu Sep 04 19:39:19 KST 2025
-base.0=D\:\\androidcode\\miniChatGPT_full_final_rebuilt\\app\\build\\intermediates\\dex\\release\\mergeDexRelease\\out\\classes.dex
-path.0=classes.dex
-renamed.0=classes.dex

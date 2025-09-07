@@ -78,34 +78,34 @@ public final class R {
     public static final class id {
         private id() {}
 
-        public static final int action_container = 0x7f08002e;
-        public static final int action_divider = 0x7f080030;
-        public static final int action_image = 0x7f080031;
-        public static final int action_text = 0x7f080038;
-        public static final int actions = 0x7f080039;
-        public static final int async = 0x7f080041;
-        public static final int blocking = 0x7f080045;
-        public static final int chronometer = 0x7f080051;
-        public static final int forever = 0x7f080077;
-        public static final int icon = 0x7f08007e;
-        public static final int icon_group = 0x7f08007f;
-        public static final int info = 0x7f080083;
-        public static final int italic = 0x7f080086;
-        public static final int line1 = 0x7f08008c;
-        public static final int line3 = 0x7f08008d;
-        public static final int normal = 0x7f08009b;
-        public static final int notification_background = 0x7f08009c;
-        public static final int notification_main_column = 0x7f08009d;
-        public static final int notification_main_column_container = 0x7f08009e;
-        public static final int right_icon = 0x7f0800ab;
-        public static final int right_side = 0x7f0800ac;
-        public static final int tag_transition_group = 0x7f0800de;
-        public static final int tag_unhandled_key_event_manager = 0x7f0800df;
-        public static final int tag_unhandled_key_listeners = 0x7f0800e0;
-        public static final int text = 0x7f0800e1;
-        public static final int text2 = 0x7f0800e2;
-        public static final int time = 0x7f0800ea;
-        public static final int title = 0x7f0800eb;
+        public static final int action_container = 0x7f08002f;
+        public static final int action_divider = 0x7f080032;
+        public static final int action_image = 0x7f080033;
+        public static final int action_text = 0x7f08003b;
+        public static final int actions = 0x7f08003c;
+        public static final int async = 0x7f080044;
+        public static final int blocking = 0x7f080048;
+        public static final int chronometer = 0x7f080054;
+        public static final int forever = 0x7f08007a;
+        public static final int icon = 0x7f080081;
+        public static final int icon_group = 0x7f080082;
+        public static final int info = 0x7f080086;
+        public static final int italic = 0x7f080089;
+        public static final int line1 = 0x7f08008f;
+        public static final int line3 = 0x7f080090;
+        public static final int normal = 0x7f08009e;
+        public static final int notification_background = 0x7f08009f;
+        public static final int notification_main_column = 0x7f0800a0;
+        public static final int notification_main_column_container = 0x7f0800a1;
+        public static final int right_icon = 0x7f0800ae;
+        public static final int right_side = 0x7f0800af;
+        public static final int tag_transition_group = 0x7f0800e1;
+        public static final int tag_unhandled_key_event_manager = 0x7f0800e2;
+        public static final int tag_unhandled_key_listeners = 0x7f0800e3;
+        public static final int text = 0x7f0800e4;
+        public static final int text2 = 0x7f0800e5;
+        public static final int time = 0x7f0800ed;
+        public static final int title = 0x7f0800ee;
     }
     public static final class integer {
         private integer() {}
@@ -125,7 +125,7 @@ public final class R {
     public static final class string {
         private string() {}
 
-        public static final int status_bar_notification_info_overflow = 0x7f0e0054;
+        public static final int status_bar_notification_info_overflow = 0x7f0e0055;
     }
     public static final class style {
         private style() {}

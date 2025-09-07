@@ -81,4 +81,11 @@ class ChatDbHelper(context: Context) : SQLiteOpenHelper(context, "chat_history.d
             db.execSQL("UPDATE conversations SET last_updated_ts = created_ts WHERE last_updated_ts IS NULL")
         }
     }
+
+    // ChatDbHelper.kt
+    override fun onConfigure(db: SQLiteDatabase) {
+        super.onConfigure(db)
+        try { db.execSQL("PRAGMA foreign_keys=ON") } catch (_: Exception) {}
+    }
+
 }

@@ -37,10 +37,27 @@ class ChatRepository(context: Context) {
         db.update("conversations", v, "id=?", arrayOf(id.toString()))
     }
 
-    fun deleteConversation(id: Long) {
+   /* fun deleteConversation(id: Long) {
         db.delete("messages", "conversation_id=?", arrayOf(id.toString()))
         db.delete("conversations", "id=?", arrayOf(id.toString()))
+    } */ // 구코드 삭제
+
+    // ChatRepository.kt (하단에 추가)
+    fun deleteConversations(ids: Collection<Long>) {
+        if (ids.isEmpty()) return
+        val db = this.javaClass.getDeclaredField("db").apply { isAccessible = true }.get(this) as android.database.sqlite.SQLiteDatabase
+        db.beginTransaction()
+        try {
+            val idStr = ids.joinToString(",")
+            // 메시지 먼저 삭제 (외래키 CASCADE가 항상 켜져있지 않을 수 있으므로 안전하게 직접 삭제)
+            db.execSQL("DELETE FROM messages WHERE conversation_id IN ($idStr)")
+            db.execSQL("DELETE FROM conversations WHERE id IN ($idStr)")
+            db.setTransactionSuccessful()
+        } finally {
+            db.endTransaction()
+        }
     }
+
 
     fun addMessage(conversationId: Long, msg: ChatMessage): Long {
         val v = ContentValues().apply {
@@ -50,9 +67,33 @@ class ChatRepository(context: Context) {
             put("ts", msg.timestamp)
         }
         val row = db.insert("messages", null, v)
+
+        // 🟢 사용자 메시지라면 세션 제목을 '마지막 입력'으로 요약/갱신
+        if (msg.isUser) {
+            val newTitle = summarizeTitle(msg.content, 12) // 12글자 제한
+            val t = ContentValues().apply { put("title", newTitle) }
+            db.update("conversations", t, "id=?", arrayOf(conversationId.toString()))
+        }
+
         touchConversation(conversationId)
         return row
     }
+
+    private fun summarizeTitle(text: String, maxLen: Int = 12): String {
+        // 줄바꿈/탭 등 공백을 하나로 정리
+        val clean = text.replace("\\s+".toRegex(), " ").trim()
+        if (clean.isEmpty()) return "New Chat"
+
+        // 유니코드 코드포인트 기준으로 12글자 제한
+        val cpCount = clean.codePointCount(0, clean.length)
+        return if (cpCount > maxLen) {
+            val endIdx = clean.offsetByCodePoints(0, maxLen)
+            clean.substring(0, endIdx) + "..."
+        } else {
+            clean
+        }
+    }
+
 
     fun getMessages(conversationId: Long, limit: Int = 1000): List<ChatMessage> {
         val out = ArrayList<ChatMessage>()

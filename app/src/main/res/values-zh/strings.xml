@@ -1,19 +1,18 @@
 <resources>
     <!-- 基本簡體 (Fallback for zh without region) -->
-    <string name="app_name">miniChatGPT</string>
     <string name="action_send">发送</string>
+    <string name="action_save">保存</string>
+    <string name="action_save_continue">保存并继续</string>
     <string name="action_settings">设置</string>
-    <string name="hint_type_message">请输入消息…</string>
-    <string name="title_api_key">输入 OpenAI API Key</string>
-    <string name="hint_api_key">sk-...</string>
+    <string name="dialog_title_warning">警告</string>
+    <string name="msg_api_key_required">请输入 API Key。</string>
+    <string name="msg_api_key_missing">尚未设置 API Key，请在设置中输入。</string>
+    <string name="msg_api_key_invalid">无效的 API Key，请在设置中检查。</string>
+    <string name="msg_offline_needed">需要网络连接。</string>
+    <string name="firstrun_title">首次运行: 请输入 OpenAI API Key</string>
+    <string name="title_api_key">OpenAI API Key</string>
     <string name="title_vibrate_duration">震动时间 (毫秒)</string>
     <string name="title_vibrate_strength">震动强度 (1-255)</string>
-    <string name="action_save">保存</string>
-    <string name="firstrun_title">首次启动：请输入 OpenAI API Key</string>
-    <string name="action_save_continue">保存并继续</string>
-    <string name="dialog_title_warning">提示</string>
-    <string name="msg_api_key_required">必须输入 API Key。</string>
-    <string name="msg_api_key_missing">未设置 API Key，请在设置中输入。</string>
-    <string name="msg_api_key_invalid">API Key 无效，请在设置中检查。</string>
-    <string name="msg_offline_needed">您处于离线状态。发送消息需要互联网连接。</string>
+    <string name="btnNewChat">新建对话</string>
+    <string name="hint_type_message">请输入消息…</string>
 </resources>

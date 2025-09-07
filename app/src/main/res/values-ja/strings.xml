@@ -1,19 +1,18 @@
 
 <resources>
-    <string name="app_name">miniChatGPT</string>
     <string name="action_send">送信</string>
-    <string name="action_settings">設定</string>
-    <string name="hint_type_message">メッセージを入力してください…</string>
-    <string name="title_api_key">OpenAI APIキーを入力</string>
-    <string name="hint_api_key">sk-...</string>
-    <string name="title_vibrate_duration">バイブ時間 (ms)</string>
-    <string name="title_vibrate_strength">バイブ強度 (1-255)</string>
     <string name="action_save">保存</string>
-    <string name="firstrun_title">初回起動: OpenAI APIキーを入力してください</string>
     <string name="action_save_continue">保存して続行</string>
+    <string name="action_settings">設定</string>
     <string name="dialog_title_warning">注意</string>
     <string name="msg_api_key_required">APIキーを入力してください。</string>
     <string name="msg_api_key_missing">APIキーが設定されていません。設定画面で入力してください。</string>
-    <string name="msg_api_key_invalid">無効なAPIキーです。設定で確認してください。</string>
-    <string name="msg_offline_needed">オフラインです。メッセージを送信するにはインターネット接続が必要です。</string>
+    <string name="msg_api_key_invalid">無効なAPIキーです。設定を確認してください。</string>
+    <string name="msg_offline_needed">ネットワーク接続が必要です。</string>
+    <string name="firstrun_title">初回起動: OpenAI APIキーを入力してください</string>
+    <string name="title_api_key">OpenAI APIキー</string>
+    <string name="title_vibrate_duration">バイブ時間 (ms)</string>
+    <string name="title_vibrate_strength">バイブ強度 (1-255)</string>
+    <string name="btnNewChat">新しい会話</string>
+    <string name="hint_type_message">メッセージを入力してください…</string>
 </resources>

@@ -1106,8 +1106,10 @@ id action_bar_root
 id action_bar_spinner
 id action_bar_subtitle
 id action_bar_title
+id action_clear_selection
 id action_container
 id action_context_bar
+id action_delete_selected
 id action_divider
 id action_image
 id action_menu_divider
@@ -1115,6 +1117,7 @@ id action_menu_presenter
 id action_mode_bar
 id action_mode_bar_stub
 id action_mode_close_button
+id action_select_all
 id action_settings
 id action_text
 id actions
@@ -1451,6 +1454,7 @@ string action_settings
 string app_name
 string appbar_scrolling_view_behavior
 string bottom_sheet_behavior
+string btnNewChat
 string character_counter_content_description
 string character_counter_pattern
 string common_google_play_services_enable_button
